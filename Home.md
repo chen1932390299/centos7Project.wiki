@@ -1,4 +1,4 @@
-# ## ### Welcome to the centos7build wiki!
+# ## ### Welcome to the centos7 wiki!
 
 <span>每日学习</span></h4>		<ul>
 											<li>
