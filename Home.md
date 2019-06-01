@@ -1,10 +1,14 @@
 # ## ### Welcome to the centos7 wiki!
-1.how to establish linux server
+## 1.how to establish linux server
 iso mirror :阿里下载64bit镜像：http://mirrors.aliyun.com/centos/7.6.1810/isos/
 Workstation 15.1.0 Pro-windows 云盘下载地址：
 链接：https://pan.baidu.com/s/1TDNyjSG_xQLrH-ocVHhjcw 
 提取码：o0t9 
-搭建服务器linux centos7教程：https://blog.csdn.net/qq_42570879/article/details/82853708
+``搭建服务器linux centos7教程：https://blog.csdn.net/qq_42570879/article/details/82853708
+
+
+
+
 
 
 
